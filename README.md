@@ -96,11 +96,11 @@ Currently working as a Software Developer & AI Engineer at **Tewos Technology So
 
 ---
 
-## 📈 GitHub Stats
+## 📈 GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Solomon-Bekele789&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Solomon-Bekele789&layout=compact&hide_border=true" alt="Top languages"/>
+  <img src="https://img.shields.io/github/followers/Solomon-Bekele789?style=for-the-badge&logo=github&label=Followers" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/Solomon-Bekele789?style=for-the-badge&logo=github&label=Stars" alt="Stars"/>
 </p>
 
 ---
@@ -108,6 +108,8 @@ Currently working as a Software Developer & AI Engineer at **Tewos Technology So
 ## 🤝 Let's Connect
 
 I'm open to full-stack and AI engineering projects, collaborations and conversations.
-📫 **Email:** solomonbekele1789@gmail.com · **LinkedIn:** [solomon-bekele](https://www.linkedin.com/in/solomon-bekele)
+
+📫 **Email:** solomonbekele1789@gmail.com
+🔗 **LinkedIn:** [solomon-bekele](https://www.linkedin.com/in/solomon-bekele)
 
 <p align="center">⭐ Thanks for visiting my profile!</p>
